@@ -1,0 +1,906 @@
+{
+  "scenario_name": "fixed_property_evening_to_midnight_patrol",
+  "frame_count": 60,
+  "frames": [
+    {
+      "frame_id": 0,
+      "timestamp": "2026-11-26T15:00:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T15:00:00",
+        "frame_id": 0,
+        "lat": 37.42198,
+        "lon": -122.08398,
+        "altitude_m": 17.5,
+        "zone": "Main Gate",
+        "battery_pct": 98.0
+      },
+      "description": "Clear afternoon view of the main gate; a brown delivery van is pulling up to the intercom.",
+      "frame_hash": "dff3eb74c25b689685d115fc1a326e98acc1affbfed82d5e46a9cbaae7367e71"
+    },
+    {
+      "frame_id": 1,
+      "timestamp": "2026-11-26T15:00:20",
+      "telemetry": {
+        "timestamp": "2026-11-26T15:00:20",
+        "frame_id": 1,
+        "lat": 37.42199,
+        "lon": -122.08399,
+        "altitude_m": 18.0,
+        "zone": "Main Gate",
+        "battery_pct": 97.2
+      },
+      "description": "The brown delivery van passes through the open main gate onto the property.",
+      "frame_hash": "2916ec565c04e4e04937ecf947ff8b42c8a409c0570ab9323e96cb3a05680c34"
+    },
+    {
+      "frame_id": 2,
+      "timestamp": "2026-11-26T15:00:40",
+      "telemetry": {
+        "timestamp": "2026-11-26T15:00:40",
+        "frame_id": 2,
+        "lat": 37.42225,
+        "lon": -122.08375,
+        "altitude_m": 20.5,
+        "zone": "Driveway",
+        "battery_pct": 96.4
+      },
+      "description": "The brown delivery van drives up the driveway and slows near the front porch.",
+      "frame_hash": "db345ef3a9c81267580812799fcdaff64528340c90ab73c38d3f2e13e05dec86"
+    },
+    {
+      "frame_id": 3,
+      "timestamp": "2026-11-26T15:01:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T15:01:00",
+        "frame_id": 3,
+        "lat": 37.42226,
+        "lon": -122.08376,
+        "altitude_m": 19.5,
+        "zone": "Driveway",
+        "battery_pct": 95.6
+      },
+      "description": "The brown delivery van is parked on the driveway; a courier walks toward the porch with a parcel.",
+      "frame_hash": "7bf3e84a254c47695f0df95d7777923f9b04fe8918d3904c85c65a49a09cd8c1"
+    },
+    {
+      "frame_id": 4,
+      "timestamp": "2026-11-26T15:01:20",
+      "telemetry": {
+        "timestamp": "2026-11-26T15:01:20",
+        "frame_id": 4,
+        "lat": 37.42227,
+        "lon": -122.08377,
+        "altitude_m": 20.0,
+        "zone": "Driveway",
+        "battery_pct": 94.8
+      },
+      "description": "The courier returns to the brown delivery van after leaving a package by the door.",
+      "frame_hash": "f2b367fe243ab791d92db2b4b40ff886eb722957f53110a00482bab4227f6961"
+    },
+    {
+      "frame_id": 5,
+      "timestamp": "2026-11-26T15:01:40",
+      "telemetry": {
+        "timestamp": "2026-11-26T15:01:40",
+        "frame_id": 5,
+        "lat": 37.42243,
+        "lon": -122.08353,
+        "altitude_m": 16.5,
+        "zone": "Garage",
+        "battery_pct": 94.0
+      },
+      "description": "Open garage bay shows a white sedan parked neatly inside; no people nearby.",
+      "frame_hash": "3f3f963f1fa01077df5be9695f5b73075068da3bf2fac3ce082b9da006b3c413"
+    },
+    {
+      "frame_id": 6,
+      "timestamp": "2026-11-26T15:02:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T15:02:00",
+        "frame_id": 6,
+        "lat": 37.42244,
+        "lon": -122.08354,
+        "altitude_m": 15.5,
+        "zone": "Garage",
+        "battery_pct": 93.2
+      },
+      "description": "White sedan remains parked stationary inside the garage; tools and shelves undisturbed.",
+      "frame_hash": "04ff0621f9f4eb8f76ef621ee8f5ca8c4ac504444488b69b5ed6f61a396d1d85"
+    },
+    {
+      "frame_id": 7,
+      "timestamp": "2026-11-26T15:02:20",
+      "telemetry": {
+        "timestamp": "2026-11-26T15:02:20",
+        "frame_id": 7,
+        "lat": 37.42225,
+        "lon": -122.08375,
+        "altitude_m": 20.0,
+        "zone": "Driveway",
+        "battery_pct": 92.4
+      },
+      "description": "The brown delivery van reverses and heads back down the driveway toward the exit.",
+      "frame_hash": "75a96c8608cce0d99250354d1b96710059fe8c408b79c375f4335b8111ac6f7e"
+    },
+    {
+      "frame_id": 8,
+      "timestamp": "2026-11-26T15:02:40",
+      "telemetry": {
+        "timestamp": "2026-11-26T15:02:40",
+        "frame_id": 8,
+        "lat": 37.42201,
+        "lon": -122.08401,
+        "altitude_m": 18.5,
+        "zone": "Main Gate",
+        "battery_pct": 91.6
+      },
+      "description": "The brown delivery van exits through the main gate and merges onto the street.",
+      "frame_hash": "20fa83d3f01ccca4ccede1085549c3e05e0d8d6f920955520ce70063318fd641"
+    },
+    {
+      "frame_id": 9,
+      "timestamp": "2026-11-26T15:03:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T15:03:00",
+        "frame_id": 9,
+        "lat": 37.42282,
+        "lon": -122.08312,
+        "altitude_m": 24.5,
+        "zone": "Perimeter",
+        "battery_pct": 90.8
+      },
+      "description": "Afternoon sweep of the east perimeter fence; clear and unobstructed.",
+      "frame_hash": "2fe3d76cb5e3a4e4192ea477bbcafa7f9a6417fd4570675a4911dc779b09abb6"
+    },
+    {
+      "frame_id": 10,
+      "timestamp": "2026-11-26T19:30:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T19:30:00",
+        "frame_id": 10,
+        "lat": 37.42198,
+        "lon": -122.08398,
+        "altitude_m": 18.0,
+        "zone": "Main Gate",
+        "battery_pct": 98.0
+      },
+      "description": "Dusk lighting at the main gate; exterior lamps on, gate closed, street quiet.",
+      "frame_hash": "17b67cad437cdc596e9daeb74d024820c0a5c668b4ff652b5b953899694f9622"
+    },
+    {
+      "frame_id": 11,
+      "timestamp": "2026-11-26T19:30:20",
+      "telemetry": {
+        "timestamp": "2026-11-26T19:30:20",
+        "frame_id": 11,
+        "lat": 37.42199,
+        "lon": -122.08399,
+        "altitude_m": 18.5,
+        "zone": "Main Gate",
+        "battery_pct": 97.2
+      },
+      "description": "A blue Ford F150 pickup truck approaches the main gate with headlights on.",
+      "frame_hash": "6fe92c882d09324e636d230cb132b6c30c067e0c59dd8c70ea95efeb177f81de"
+    },
+    {
+      "frame_id": 12,
+      "timestamp": "2026-11-26T19:30:40",
+      "telemetry": {
+        "timestamp": "2026-11-26T19:30:40",
+        "frame_id": 12,
+        "lat": 37.42225,
+        "lon": -122.08375,
+        "altitude_m": 19.5,
+        "zone": "Driveway",
+        "battery_pct": 96.4
+      },
+      "description": "The blue Ford F150 enters the driveway slowly from the main gate.",
+      "frame_hash": "a4b86873a2a22abdffc5f5c2ea4c69c016aab45c348c37f470b1fd28df0f6795"
+    },
+    {
+      "frame_id": 13,
+      "timestamp": "2026-11-26T19:31:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T19:31:00",
+        "frame_id": 13,
+        "lat": 37.42226,
+        "lon": -122.08376,
+        "altitude_m": 20.0,
+        "zone": "Driveway",
+        "battery_pct": 95.6
+      },
+      "description": "The blue Ford F150 drives midway up the driveway and pauses briefly.",
+      "frame_hash": "d6e4eaed9281a9905f1636d0845a4683797feb0c46d4d1c11c5397c36913bd7f"
+    },
+    {
+      "frame_id": 14,
+      "timestamp": "2026-11-26T19:31:20",
+      "telemetry": {
+        "timestamp": "2026-11-26T19:31:20",
+        "frame_id": 14,
+        "lat": 37.42227,
+        "lon": -122.08377,
+        "altitude_m": 20.5,
+        "zone": "Driveway",
+        "battery_pct": 94.8
+      },
+      "description": "The blue Ford F150 stops near the turnaround area in the driveway; engine idling.",
+      "frame_hash": "7d10c3227c7776fe28bbce88dc75ef19f5c8de848498725072cc34546540f1d2"
+    },
+    {
+      "frame_id": 15,
+      "timestamp": "2026-11-26T19:31:40",
+      "telemetry": {
+        "timestamp": "2026-11-26T19:31:40",
+        "frame_id": 15,
+        "lat": 37.42243,
+        "lon": -122.08353,
+        "altitude_m": 15.5,
+        "zone": "Garage",
+        "battery_pct": 94.0
+      },
+      "description": "Garage exterior and interior view: the white sedan is parked inside; garage door half-lit.",
+      "frame_hash": "430001293f3d643670f65bcebec35c5aca50b97d43bb292f255039c82a9580ef"
+    },
+    {
+      "frame_id": 16,
+      "timestamp": "2026-11-26T19:32:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T19:32:00",
+        "frame_id": 16,
+        "lat": 37.42224,
+        "lon": -122.08374,
+        "altitude_m": 20.0,
+        "zone": "Driveway",
+        "battery_pct": 93.2
+      },
+      "description": "The blue Ford F150 reverses out of the turnaround and exits down the driveway.",
+      "frame_hash": "de2adbf018c2ac784b0d70638c4ce363ac04bef744526c5ece8e9dc79610a846"
+    },
+    {
+      "frame_id": 17,
+      "timestamp": "2026-11-26T19:32:20",
+      "telemetry": {
+        "timestamp": "2026-11-26T19:32:20",
+        "frame_id": 17,
+        "lat": 37.422,
+        "lon": -122.084,
+        "altitude_m": 18.5,
+        "zone": "Main Gate",
+        "battery_pct": 92.4
+      },
+      "description": "The blue Ford F150 departs through the main gate onto the road.",
+      "frame_hash": "e8d855ba2b0960ba60f8b8ce39e31fc697896753152db7167510c28899e3bcac"
+    },
+    {
+      "frame_id": 18,
+      "timestamp": "2026-11-26T19:32:40",
+      "telemetry": {
+        "timestamp": "2026-11-26T19:32:40",
+        "frame_id": 18,
+        "lat": 37.42261,
+        "lon": -122.08421,
+        "altitude_m": 21.5,
+        "zone": "Backyard",
+        "battery_pct": 91.6
+      },
+      "description": "Evening scan of the backyard lawn and patio; patio furniture orderly, no movement.",
+      "frame_hash": "efa9b57900a77d526455ccf9ffd75d148e08cd32c7069a172989202fe2d3b0f2"
+    },
+    {
+      "frame_id": 19,
+      "timestamp": "2026-11-26T19:33:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T19:33:00",
+        "frame_id": 19,
+        "lat": 37.42262,
+        "lon": -122.08422,
+        "altitude_m": 22.0,
+        "zone": "Backyard",
+        "battery_pct": 90.8
+      },
+      "description": "Backyard pool deck and garden path are empty and well-lit.",
+      "frame_hash": "12a73e81d2579dc87f354f0de2a017c8666229ce441ea3566580308bd00b86ab"
+    },
+    {
+      "frame_id": 20,
+      "timestamp": "2026-11-26T19:33:20",
+      "telemetry": {
+        "timestamp": "2026-11-26T19:33:20",
+        "frame_id": 20,
+        "lat": 37.42278,
+        "lon": -122.08308,
+        "altitude_m": 25.5,
+        "zone": "Perimeter",
+        "battery_pct": 90.0
+      },
+      "description": "North perimeter fence line is intact with no people or vehicles outside.",
+      "frame_hash": "02a84e5489732a457a3ae1bc23857831b053737b683bb20bf14066a982172412"
+    },
+    {
+      "frame_id": 21,
+      "timestamp": "2026-11-26T19:33:40",
+      "telemetry": {
+        "timestamp": "2026-11-26T19:33:40",
+        "frame_id": 21,
+        "lat": 37.42279,
+        "lon": -122.08309,
+        "altitude_m": 24.5,
+        "zone": "Perimeter",
+        "battery_pct": 89.2
+      },
+      "description": "West perimeter hedge and side gate are closed and clear.",
+      "frame_hash": "e376a0ceb86290fc960ecf0c8316ab6bd6dc76f439f5682a8b47ae343a1c9d07"
+    },
+    {
+      "frame_id": 22,
+      "timestamp": "2026-11-26T20:10:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T20:10:00",
+        "frame_id": 22,
+        "lat": 37.4228,
+        "lon": -122.0831,
+        "altitude_m": 25.0,
+        "zone": "Perimeter",
+        "battery_pct": 98.0
+      },
+      "description": "Routine evening sweep along the north perimeter; empty and normal.",
+      "frame_hash": "14ff3c9507b3fb344cf5ef9fefe26af044564a3f3aec237318f0d07b6326cb4e"
+    },
+    {
+      "frame_id": 23,
+      "timestamp": "2026-11-26T20:10:20",
+      "telemetry": {
+        "timestamp": "2026-11-26T20:10:20",
+        "frame_id": 23,
+        "lat": 37.42281,
+        "lon": -122.08311,
+        "altitude_m": 25.5,
+        "zone": "Perimeter",
+        "battery_pct": 97.2
+      },
+      "description": "South perimeter fence is clear; no activity detected.",
+      "frame_hash": "132e5848274cad8bda96a7d5a149ee8344d9447b5d1a05933455ec711e7233f4"
+    },
+    {
+      "frame_id": 24,
+      "timestamp": "2026-11-26T20:10:40",
+      "telemetry": {
+        "timestamp": "2026-11-26T20:10:40",
+        "frame_id": 24,
+        "lat": 37.42262,
+        "lon": -122.08422,
+        "altitude_m": 21.5,
+        "zone": "Backyard",
+        "battery_pct": 96.4
+      },
+      "description": "Backyard grass and deck are completely empty under porch lights.",
+      "frame_hash": "45917a6d4bf6901b719a14bdfd0666866b014a8f4299903b633bbff5142e5d55"
+    },
+    {
+      "frame_id": 25,
+      "timestamp": "2026-11-26T20:11:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T20:11:00",
+        "frame_id": 25,
+        "lat": 37.42258,
+        "lon": -122.08418,
+        "altitude_m": 22.0,
+        "zone": "Backyard",
+        "battery_pct": 95.6
+      },
+      "description": "Backyard shed door is closed and locked; no movement.",
+      "frame_hash": "9b303d93df514a274a24cd8004839103996823c0f7f50dce4206d1488e3c27f5"
+    },
+    {
+      "frame_id": 26,
+      "timestamp": "2026-11-26T20:11:20",
+      "telemetry": {
+        "timestamp": "2026-11-26T20:11:20",
+        "frame_id": 26,
+        "lat": 37.42224,
+        "lon": -122.08374,
+        "altitude_m": 20.5,
+        "zone": "Driveway",
+        "battery_pct": 94.8
+      },
+      "description": "Driveway is empty; security floodlights illuminate clean pavement.",
+      "frame_hash": "f56d9e0b4b5368bf28737954bfe21a575c417d9cecace84fa2bae5bbb05e76ce"
+    },
+    {
+      "frame_id": 27,
+      "timestamp": "2026-11-26T20:11:40",
+      "telemetry": {
+        "timestamp": "2026-11-26T20:11:40",
+        "frame_id": 27,
+        "lat": 37.422,
+        "lon": -122.084,
+        "altitude_m": 17.5,
+        "zone": "Main Gate",
+        "battery_pct": 94.0
+      },
+      "description": "Main gate is closed and secure; no vehicles or pedestrians in sight.",
+      "frame_hash": "2844315eb7e2adae035cd609eb1656fdda9de52700486d0e3fa94d172f2be2b4"
+    },
+    {
+      "frame_id": 28,
+      "timestamp": "2026-11-26T20:12:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T20:12:00",
+        "frame_id": 28,
+        "lat": 37.42201,
+        "lon": -122.08401,
+        "altitude_m": 18.0,
+        "zone": "Main Gate",
+        "battery_pct": 93.2
+      },
+      "description": "Main gate roadway is quiet and empty.",
+      "frame_hash": "725b4bbcdde6900d5b09ab80cc0d83104e5adefb79ab0c6479559410cfa6c0d7"
+    },
+    {
+      "frame_id": 29,
+      "timestamp": "2026-11-26T20:12:20",
+      "telemetry": {
+        "timestamp": "2026-11-26T20:12:20",
+        "frame_id": 29,
+        "lat": 37.42247,
+        "lon": -122.08357,
+        "altitude_m": 16.5,
+        "zone": "Garage",
+        "battery_pct": 92.4
+      },
+      "description": "Garage area is quiet; the white sedan remains parked inside the garage.",
+      "frame_hash": "ebafad90b3bde5ee7eb58c1afcb126e313ee50c4c22388363b1e8b26fc26efdf"
+    },
+    {
+      "frame_id": 30,
+      "timestamp": "2026-11-26T20:12:40",
+      "telemetry": {
+        "timestamp": "2026-11-26T20:12:40",
+        "frame_id": 30,
+        "lat": 37.42278,
+        "lon": -122.08308,
+        "altitude_m": 24.5,
+        "zone": "Perimeter",
+        "battery_pct": 91.6
+      },
+      "description": "East perimeter tree line is still; normal baseline conditions.",
+      "frame_hash": "637e65a335a473f8930f3f742003a4f0347e44c1339120e639e1aeaefff4d60d"
+    },
+    {
+      "frame_id": 31,
+      "timestamp": "2026-11-26T20:13:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T20:13:00",
+        "frame_id": 31,
+        "lat": 37.42259,
+        "lon": -122.08419,
+        "altitude_m": 22.0,
+        "zone": "Backyard",
+        "battery_pct": 90.8
+      },
+      "description": "Final evening backyard pass; all clear and normal.",
+      "frame_hash": "06a1876fed56e311beaee8fd3167b87b3a84d93b38aad2a4a3f16bbbe077613e"
+    },
+    {
+      "frame_id": 32,
+      "timestamp": "2026-11-26T22:15:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T22:15:00",
+        "frame_id": 32,
+        "lat": 37.422,
+        "lon": -122.084,
+        "altitude_m": 18.5,
+        "zone": "Main Gate",
+        "battery_pct": 98.0
+      },
+      "description": "Nighttime view of the main gate; roadway quiet under streetlight.",
+      "frame_hash": "b51a91055f5d0666b9f1ef3b01e830370616e6c3b1171820458d350614e2422b"
+    },
+    {
+      "frame_id": 33,
+      "timestamp": "2026-11-26T22:15:20",
+      "telemetry": {
+        "timestamp": "2026-11-26T22:15:20",
+        "frame_id": 33,
+        "lat": 37.42201,
+        "lon": -122.08401,
+        "altitude_m": 17.5,
+        "zone": "Main Gate",
+        "battery_pct": 97.2
+      },
+      "description": "A blue Ford F150 pickup truck returns and pulls up to the main gate.",
+      "frame_hash": "6022e45359a3bde9908756abaecfe8da192968cfec560de9ae45ff5a6e954758"
+    },
+    {
+      "frame_id": 34,
+      "timestamp": "2026-11-26T22:15:40",
+      "telemetry": {
+        "timestamp": "2026-11-26T22:15:40",
+        "frame_id": 34,
+        "lat": 37.42227,
+        "lon": -122.08377,
+        "altitude_m": 20.0,
+        "zone": "Driveway",
+        "battery_pct": 96.4
+      },
+      "description": "The blue Ford F150 enters the driveway a second time with headlights dimmed.",
+      "frame_hash": "85decae3d59f0221a6a320c381d01d1ba0f79e01769d81d4815cdeb5771b986a"
+    },
+    {
+      "frame_id": 35,
+      "timestamp": "2026-11-26T22:16:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T22:16:00",
+        "frame_id": 35,
+        "lat": 37.42223,
+        "lon": -122.08373,
+        "altitude_m": 20.5,
+        "zone": "Driveway",
+        "battery_pct": 95.6
+      },
+      "description": "The blue Ford F150 creeps slowly up the driveway toward the garage apron.",
+      "frame_hash": "32fdc0f61b9b0e8716862f076a36fb6628512764e3c5d62093891ebc5ea0108a"
+    },
+    {
+      "frame_id": 36,
+      "timestamp": "2026-11-26T22:16:20",
+      "telemetry": {
+        "timestamp": "2026-11-26T22:16:20",
+        "frame_id": 36,
+        "lat": 37.42224,
+        "lon": -122.08374,
+        "altitude_m": 19.5,
+        "zone": "Driveway",
+        "battery_pct": 94.8
+      },
+      "description": "The blue Ford F150 idles in the driveway for a moment without anyone exiting.",
+      "frame_hash": "29ed10ce1c653b77783c3f1deebb4b75538b8e00bc7ca817fb20616e32e9dc9e"
+    },
+    {
+      "frame_id": 37,
+      "timestamp": "2026-11-26T22:16:40",
+      "telemetry": {
+        "timestamp": "2026-11-26T22:16:40",
+        "frame_id": 37,
+        "lat": 37.42245,
+        "lon": -122.08355,
+        "altitude_m": 16.0,
+        "zone": "Garage",
+        "battery_pct": 94.0
+      },
+      "description": "Night view of the garage; the white sedan is still parked inside, lights off.",
+      "frame_hash": "b29b8f933eca5757b325d9e6ff1cbad9867f1dc175877b7340c2b04bdfcd7c8e"
+    },
+    {
+      "frame_id": 38,
+      "timestamp": "2026-11-26T22:17:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T22:17:00",
+        "frame_id": 38,
+        "lat": 37.42226,
+        "lon": -122.08376,
+        "altitude_m": 20.5,
+        "zone": "Driveway",
+        "battery_pct": 93.2
+      },
+      "description": "The blue Ford F150 backs down the driveway toward the main gate.",
+      "frame_hash": "b6b947777ce88cd2886b1967888a93498d0a04acfc3a20d9b0ce3b29fdf531ce"
+    },
+    {
+      "frame_id": 39,
+      "timestamp": "2026-11-26T22:17:20",
+      "telemetry": {
+        "timestamp": "2026-11-26T22:17:20",
+        "frame_id": 39,
+        "lat": 37.42202,
+        "lon": -122.08402,
+        "altitude_m": 17.5,
+        "zone": "Main Gate",
+        "battery_pct": 92.4
+      },
+      "description": "The blue Ford F150 exits the main gate and drives away westbound.",
+      "frame_hash": "0c55d8b1aa026782e7f626352f78e6fe1c35525e03ff6dd2cf4f0ea4f0ad00a4"
+    },
+    {
+      "frame_id": 40,
+      "timestamp": "2026-11-26T22:17:40",
+      "telemetry": {
+        "timestamp": "2026-11-26T22:17:40",
+        "frame_id": 40,
+        "lat": 37.42278,
+        "lon": -122.08308,
+        "altitude_m": 25.0,
+        "zone": "Perimeter",
+        "battery_pct": 91.6
+      },
+      "description": "Late-night check of the north perimeter fence; dark and quiet.",
+      "frame_hash": "c9cfcb9ae5439848547150563d168fc2920ff6a39c8100f889a5ede0e9f4e46d"
+    },
+    {
+      "frame_id": 41,
+      "timestamp": "2026-11-26T22:18:00",
+      "telemetry": {
+        "timestamp": "2026-11-26T22:18:00",
+        "frame_id": 41,
+        "lat": 37.42279,
+        "lon": -122.08309,
+        "altitude_m": 25.5,
+        "zone": "Perimeter",
+        "battery_pct": 90.8
+      },
+      "description": "West perimeter walkway is clear; no motion observed.",
+      "frame_hash": "0296913637c0b4fd674d3e66788e0ad39777c63a6af1d9016e7d20328ecb22b6"
+    },
+    {
+      "frame_id": 42,
+      "timestamp": "2026-11-26T22:18:20",
+      "telemetry": {
+        "timestamp": "2026-11-26T22:18:20",
+        "frame_id": 42,
+        "lat": 37.4226,
+        "lon": -122.0842,
+        "altitude_m": 21.5,
+        "zone": "Backyard",
+        "battery_pct": 90.0
+      },
+      "description": "Backyard patio and lawn are dark and empty.",
+      "frame_hash": "3ef4dda9d6dcace50ffb017edcc4a95bcf469a100f68c1fa6a7f1a13a87a59c3"
+    },
+    {
+      "frame_id": 43,
+      "timestamp": "2026-11-26T22:18:40",
+      "telemetry": {
+        "timestamp": "2026-11-26T22:18:40",
+        "frame_id": 43,
+        "lat": 37.42261,
+        "lon": -122.08421,
+        "altitude_m": 22.0,
+        "zone": "Backyard",
+        "battery_pct": 89.2
+      },
+      "description": "Rear fence gate is closed; no signs of disturbance.",
+      "frame_hash": "af679629235a011e1bdbcac25dd5b88b284f15ca2850f0bcd182ff4fbaa73429"
+    },
+    {
+      "frame_id": 44,
+      "timestamp": "2026-11-27T00:00:00",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:00:00",
+        "frame_id": 44,
+        "lat": 37.42282,
+        "lon": -122.08312,
+        "altitude_m": 25.5,
+        "zone": "Perimeter",
+        "battery_pct": 98.0
+      },
+      "description": "Midnight patrol begins along the east perimeter; all quiet.",
+      "frame_hash": "bc7cbea495e5f59dedd982a8c099e7b0524ef96394ff7db1511befc62be569bc"
+    },
+    {
+      "frame_id": 45,
+      "timestamp": "2026-11-27T00:00:20",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:00:20",
+        "frame_id": 45,
+        "lat": 37.42223,
+        "lon": -122.08373,
+        "altitude_m": 19.5,
+        "zone": "Driveway",
+        "battery_pct": 97.2
+      },
+      "description": "Driveway is empty at midnight under motion-sensor lights.",
+      "frame_hash": "4426f0a7f82b6b4d72c30581a1e177767813070e3a4188b12ec94a8cb311b724"
+    },
+    {
+      "frame_id": 46,
+      "timestamp": "2026-11-27T00:00:40",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:00:40",
+        "frame_id": 46,
+        "lat": 37.42199,
+        "lon": -122.08399,
+        "altitude_m": 18.0,
+        "zone": "Main Gate",
+        "battery_pct": 96.4
+      },
+      "description": "Main gate is closed; shadows along the sidewalk.",
+      "frame_hash": "8dcd051526a16f44eeab946d1f22b0d9ece254abbedec8326ce4c4f38099fd2f"
+    },
+    {
+      "frame_id": 47,
+      "timestamp": "2026-11-27T00:01:00",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:01:00",
+        "frame_id": 47,
+        "lat": 37.422,
+        "lon": -122.084,
+        "altitude_m": 18.5,
+        "zone": "Main Gate",
+        "battery_pct": 95.6
+      },
+      "description": "A person in a dark hoodie is standing outside the main gate looking onto the property.",
+      "frame_hash": "631c2e0c2a4110e223106399ca5fedbbd76cd61a3f05436ec8d48041839d18aa"
+    },
+    {
+      "frame_id": 48,
+      "timestamp": "2026-11-27T00:01:20",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:01:20",
+        "frame_id": 48,
+        "lat": 37.42201,
+        "lon": -122.08401,
+        "altitude_m": 17.5,
+        "zone": "Main Gate",
+        "battery_pct": 94.8
+      },
+      "description": "The same person in a dark hoodie remains loitering at the main gate, pacing near the keypad.",
+      "frame_hash": "e44629a2bbaa50904e4381e607b855b0671caa28de37cf3fe65ad573b097e024"
+    },
+    {
+      "frame_id": 49,
+      "timestamp": "2026-11-27T00:01:40",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:01:40",
+        "frame_id": 49,
+        "lat": 37.42202,
+        "lon": -122.08402,
+        "altitude_m": 18.0,
+        "zone": "Main Gate",
+        "battery_pct": 94.0
+      },
+      "description": "The person in a dark hoodie continues loitering by the main gate, peering through the bars.",
+      "frame_hash": "6e244dde5bda0ac647b945ff34e673564dc1e0c35459032ae3845439c81a3de3"
+    },
+    {
+      "frame_id": 50,
+      "timestamp": "2026-11-27T00:02:00",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:02:00",
+        "frame_id": 50,
+        "lat": 37.42198,
+        "lon": -122.08398,
+        "altitude_m": 18.5,
+        "zone": "Main Gate",
+        "battery_pct": 93.2
+      },
+      "description": "The person in a dark hoodie is still lingering at the main gate and checking their phone.",
+      "frame_hash": "70698d9bfe0f640ff9ab67a563015c3b62e4f3dedc2df979c7785a1e39d0f0b7"
+    },
+    {
+      "frame_id": 51,
+      "timestamp": "2026-11-27T00:02:20",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:02:20",
+        "frame_id": 51,
+        "lat": 37.42199,
+        "lon": -122.08399,
+        "altitude_m": 17.5,
+        "zone": "Main Gate",
+        "battery_pct": 92.4
+      },
+      "description": "The person in a dark hoodie remains loitering near the main gate post, scanning the driveway.",
+      "frame_hash": "f00dd24ff70838927ee7ed3d61d5c7d95ba88b1e38fcba54e3700e9022114e82"
+    },
+    {
+      "frame_id": 52,
+      "timestamp": "2026-11-27T00:02:40",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:02:40",
+        "frame_id": 52,
+        "lat": 37.422,
+        "lon": -122.084,
+        "altitude_m": 18.0,
+        "zone": "Main Gate",
+        "battery_pct": 91.6
+      },
+      "description": "The person in a dark hoodie lingers at the main gate for a sixth frame before stepping back.",
+      "frame_hash": "89ef880655d0efb4f35dc8b9d4d0226051fd60c606719a6e51d14c8fc75df7e4"
+    },
+    {
+      "frame_id": 53,
+      "timestamp": "2026-11-27T00:03:00",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:03:00",
+        "frame_id": 53,
+        "lat": 37.42201,
+        "lon": -122.08401,
+        "altitude_m": 18.5,
+        "zone": "Main Gate",
+        "battery_pct": 90.8
+      },
+      "description": "The person walks away down the sidewalk; main gate entrance is now empty.",
+      "frame_hash": "77472782c639d4f110d2e1dc71215a0307416974b3959d60ac41aa718ebcd44f"
+    },
+    {
+      "frame_id": 54,
+      "timestamp": "2026-11-27T00:03:20",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:03:20",
+        "frame_id": 54,
+        "lat": 37.42227,
+        "lon": -122.08377,
+        "altitude_m": 19.5,
+        "zone": "Driveway",
+        "battery_pct": 90.0
+      },
+      "description": "Post-incident check of the driveway; clear and no intrusion observed.",
+      "frame_hash": "858964debc0c7d4c80d962e3ae9d89e9e835e71edaad5b77326b0769962daae3"
+    },
+    {
+      "frame_id": 55,
+      "timestamp": "2026-11-27T00:03:40",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:03:40",
+        "frame_id": 55,
+        "lat": 37.42243,
+        "lon": -122.08353,
+        "altitude_m": 16.0,
+        "zone": "Garage",
+        "battery_pct": 89.2
+      },
+      "description": "Garage check after midnight; white sedan parked undisturbed inside.",
+      "frame_hash": "662c3036964db31ac32727d99db436badc3edac196bcadf046f0fa261c0aeea4"
+    },
+    {
+      "frame_id": 56,
+      "timestamp": "2026-11-27T00:04:00",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:04:00",
+        "frame_id": 56,
+        "lat": 37.42259,
+        "lon": -122.08419,
+        "altitude_m": 22.5,
+        "zone": "Backyard",
+        "battery_pct": 88.4
+      },
+      "description": "Backyard scan shows no people or movement; doors closed.",
+      "frame_hash": "c60ebdc48a88232a1fc11f69d83edecadc2b6ebc2b76bd08516ea9d7f8556b4c"
+    },
+    {
+      "frame_id": 57,
+      "timestamp": "2026-11-27T00:04:20",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:04:20",
+        "frame_id": 57,
+        "lat": 37.4228,
+        "lon": -122.0831,
+        "altitude_m": 24.5,
+        "zone": "Perimeter",
+        "battery_pct": 87.6
+      },
+      "description": "North perimeter fence check; intact and clear.",
+      "frame_hash": "a04de90ddea3d3387f0ff62b60349ff59fdebddbaed1586e2ae89c876302b832"
+    },
+    {
+      "frame_id": 58,
+      "timestamp": "2026-11-27T00:04:40",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:04:40",
+        "frame_id": 58,
+        "lat": 37.42281,
+        "lon": -122.08311,
+        "altitude_m": 25.0,
+        "zone": "Perimeter",
+        "battery_pct": 86.8
+      },
+      "description": "South perimeter final check; all clear.",
+      "frame_hash": "650186d11a90aa8c796be5a4b81259588bb6828ef2044a28802f3d748c90ad14"
+    },
+    {
+      "frame_id": 59,
+      "timestamp": "2026-11-27T00:05:00",
+      "telemetry": {
+        "timestamp": "2026-11-27T00:05:00",
+        "frame_id": 59,
+        "lat": 37.42202,
+        "lon": -122.08402,
+        "altitude_m": 18.5,
+        "zone": "Main Gate",
+        "battery_pct": 86.0
+      },
+      "description": "Final hover over the main gate before returning to dock; area clear.",
+      "frame_hash": "5289984c6a138acba66f0561a116fab5c38b14753269f6efe4bdb740807d9e52"
+    }
+  ]
+}

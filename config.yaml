@@ -1,0 +1,31 @@
+mode: sim  # "sim" or "live"
+
+video:
+  sample_fps: 0.5
+  scenario_path: data/scenario.json
+
+vlm:
+  model: gemini-2.5-flash
+  cache_dir: data/cache/vlm
+  max_retries: 5
+  base_backoff_sec: 1.0
+
+storage:
+  sqlite_path: data/index/events.db
+  chroma_dir: data/index/chroma
+  alerts_log_path: data/index/alerts.log
+  events_log_path: data/index/events.log
+
+rules:
+  night_start: "22:00"
+  night_end: "05:00"
+  loiter_min_frames: 5
+  repeat_vehicle_entries: 2
+  low_battery_pct: 25.0
+  cooldown_seconds: 300
+  restricted_zones:
+    - Main Gate
+    - Perimeter
+    - Backyard
+  known_vehicles:
+    - white sedan
